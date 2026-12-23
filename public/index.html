@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101020">
+  <title>Aurolea EventHub | Discover events in Sri Lanka</title>
+  <meta name="application-name" content="Aurolea EventHub">
+  <meta name="description" content="Discover events, reserve tickets and manage your bookings with Aurolea EventHub.">
+  <link rel="icon" type="image/png" href="assets/img1.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="inventory.js"></script>
+  <script defer src="ticket-pdf.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="snow.js"></script>
+</head>
+<body>
+  <div id="opening-intro" class="opening-intro" role="status" aria-label="Aurolea EventHub loading">
+    <div class="intro-glow" aria-hidden="true"></div>
+    <div class="intro-center">
+      <div class="intro-tickets" aria-hidden="true">
+        <div class="intro-ticket ticket-back"><div class="intro-ticket-face"><span>AUROLEA EVENTHUB</span><b>LIVE</b></div><div class="intro-ticket-stub"><span class="brand-logo ticket-logo"></span></div></div>
+        <div class="intro-ticket ticket-front"><div class="intro-ticket-face"><span>EVENT PASS</span><b>ADMIT<br>ONE</b><i></i></div><div class="intro-ticket-stub"><span class="brand-logo ticket-logo"></span></div></div>
+      </div>
+      <div class="intro-brand"><span class="brand-logo intro-logo" aria-hidden="true"></span><div class="intro-name"><strong>Aurolea</strong><span>EventHub</span></div></div>
+      <div class="intro-progress" aria-hidden="true"><span></span></div>
+      <p>Opening Aurolea EventHub</p>
+    </div>
+    <button type="button" class="intro-skip" data-action="skip-intro">Skip intro →</button>
+  </div>
+  <header class="top">
+    <div class="nav">
+      <a class="brand" href="#explore" aria-label="Aurolea EventHub home"><span class="brand-logo" aria-hidden="true"></span><span class="brand-type"><strong>Aurolea</strong><span>EventHub</span></span></a>
+      <nav id="navlinks" aria-label="Main navigation"></nav>
+      <div id="account"></div>
+    </div>
+  </header>
+  <div id="demo-banner" hidden>Interactive preview · Sample data only. No real payments or authentication.</div>
+  <main id="main" tabindex="-1"></main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><a class="brand" href="#explore" aria-label="Aurolea EventHub home"><span class="brand-logo" aria-hidden="true"></span><span class="brand-type"><strong>Aurolea</strong><span>EventHub</span></span></a><p>Discover events across Sri Lanka.</p><small>University project · Payments are simulated.</small></div>
+      <div><h3>Explore</h3><a href="#explore">Home</a><a href="#events">Events</a><a href="#about">About us</a></div>
+      <div><h3>Help & sharing</h3><a href="#contact">Contact</a><button class="footer-link" data-action="contact-info">Contact information</button><button class="footer-link" data-action="share">Share Aurolea EventHub ↗</button><a target="_blank" rel="noopener noreferrer" href="https://wa.me/?text=Discover%20Aurolea%20EventHub%20%E2%80%94%20a%20university%20event%20booking%20project.">Share on WhatsApp ↗</a></div>
+    </div>
+    <div class="footer-bottom">Aurolea EventHub · Academic software demonstration <span>Built with Node.js and MongoDB</span></div>
+  </footer>
+  <dialog id="modal" aria-labelledby="modal-title"><div id="modal-body"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
